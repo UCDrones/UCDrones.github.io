@@ -111,7 +111,7 @@ FRIA (FAA-Recognized Identification Area)
 
 NDAA / Section 848
 
-: The National Defense Authorization Act; Section 848 refers to specific UAS-related provisions restricting the use of federal funds for certain foreign-manufactured drones. See [NDAA Compliance](ndaa-compliance.qmd).
+: The National Defense Authorization Act; Section 848 refers to specific UAS-related provisions restricting the use of federal funds for certain foreign-manufactured drones.
 
 Blue UAS
 

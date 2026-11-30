@@ -1,0 +1,66 @@
+---
+title: "Filing a NOTAM"
+description: "How to file a UAS NOTAM by phone with Flight Service"
+---
+
+::: {.callout-note}
+## When is a NOTAM required?
+
+A NOTAM is **not** required for flights under Part 107. It is required when you fly under a Certificate of Authorization (COA) as a public aircraft and the COA requires one. See the [FAA FAQ](https://www.faa.gov/faq/am-i-required-issue-notice-airman-notam-when-i-fly-my-drone).
+:::
+
+## Before you call
+
+Have the following information ready:
+
+- **Location**
+- **Time**, in both local and Zulu (UTC/GMT)
+- **Altitudes**
+- **Description of activity**
+- **Waiver and/or COA number**
+- **PIC name and contact information**
+
+## Call NOTAM Filing Services
+
+**[1-877-4-US-NTMS (1-877-487-6867)](tel:+18774876867)**
+
+## When to submit
+
+Submit **between 72 and 24 hours before** your flight(s).
+
+## Useful notes
+
+### Location
+
+- Give the location as a distance in nautical miles and a direction from the nearest VOR (radial).
+  - Use an online sectional chart to find the VOR radial for your location. [SkyVector](https://skyvector.com/) is a good resource.
+- If the location is within 5 NM of a non-private airport, also have the distance and direction from that airport.
+  - If you are within 5 NM of a private airport but farther from any non-private airport, have both the VOR and the airport distance/direction ready before calling, just in case.
+
+### Description
+
+- "Drone flights" is usually enough.
+- Give a radius of activity in nautical miles (for example, a 1 NM radius). Be generous rather than conservative with this distance.
+
+### Altitudes
+
+- "Ground to 400 ft AGL" is usually all that is required.
+
+## Finding the VOR radial and distance
+
+The easiest way is to use [SkyVector](https://skyvector.com/):
+
+1. Open SkyVector and zoom in to your flight area.
+2. **Right-click** on your flight area. A popup appears listing nearby airports and navaids, with the closest airport first.
+3. Find the nearest VOR in that list (it may be labeled VOR, VORTAC, or VOR/DME) and click **Plan** next to it. This sets the VOR as the first point of a flight plan.
+4. **Right-click** your flight area again and click **Plan** on the location entry. The flight plan now runs from the VOR to your site.
+5. Read the **course** and **distance** for that leg. The course is your radial and the distance is your DME. Write it down as `VOR identifier / radial / distance`, for example `SAC / 090 / 12 NM`.
+
+Repeat steps 2–5 using the nearest airport instead of the VOR if you are within 5 NM of an airport.
+
+
+::: {.callout-note}
+## Latitude/longitude also works
+
+Flight Service may ask whether the activity is at an airport or whether you want to give latitude/longitude. Have your site's coordinates ready as well as the VOR radial and distance.
+:::
