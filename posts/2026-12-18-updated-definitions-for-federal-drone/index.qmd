@@ -1,0 +1,43 @@
+---
+title: "Updated Definitions for Federal Drone Restrictions"
+date: "2026-12-18"
+description: "Federal Acquisition Security Council updates list of Associated Elements"
+categories: [Regulations, CUAS]
+image: /images/NDAA.jpg
+draft: false
+---
+
+![](/images/NDAA.jpg){alt="" width="30%" fig-align="center"}
+
+When the American Security Drone Act of 2023 banned the purchase and use of drones and associated elements from 'certain foreign entities' it left the definition of 'associated elements' vague. The statute simply noted that the restriction included 
+
+>associated elements related to the collection and transmission of sensitive information (consisting of communication links and the components that control the unmanned aircraft) that enable the operator to operate the aircraft in the National Airspace System
+
+As noted with the release of ASDA, that this differed from prior definitions from the 2020 NDAA Section 848 that applied to the military, as well as Executive Order 13981.
+
+On December 8, 2026, the Federal Acquisition Security Council (tasked to enforce ASDA) published an interim rule to establish their definition of 'associated elements' subject to ASDA.
+
+The list is now 
+
+1. UA Flight Control System or Other Onboard Computer
+    - Includes any programmable or network-accessible devices, including gimbals, cameras.
+    - Only excludes non-programmable 'sensors'
+2. UA or UAS Communication System
+    - Includes any device that transmits or receives C2 telemetry or mission data. 
+    - Not just radio systems, includes GPS, and payload systems that have bi-directional communication with the autopilot. 
+3. UA or UAS Ground Control Station (GCS)
+    - Any device where the operator can monitor and control the flight
+4. UA or UAS Docking Station
+5. UA or UAS Network Management Software
+6. UA or UAS Mission Planning and Operating Software
+    - Any software that plans and executes mission and navigation
+7. Battery
+8. Battery Management System
+9. Motor
+10. Electronic Speed Controller (ESC)
+
+The biggest change is that while batteries and motors aren't susceptible to 'cyber risk' they're included on this new list due to 'economic and supply chain risks'
+
+You can read the full announcement on the [Federal Register Announcement](https://www.federalregister.gov/documents/2026/12/08/2026-24845/american-security-drone-act-of-2023-unmanned-aircraft-system-uas-list-of-associated-elements)
+
+[← Back to Recent News](../../recent-news.qmd)

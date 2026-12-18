@@ -102,6 +102,15 @@ div.quarto-post .thumbnail img {
   object-fit: contain !important;
 }
 
+// ---- Block quotes ----
+main blockquote,
+.quarto-container blockquote {
+  border-left: 4px solid $brand-blue-dark;
+  color: $brand-gray-extra-dark;
+  background-color: $gray-100;
+  padding: 0.5rem 1rem;
+}
+
 // ---- VLOS estimator ----
 // Inputs use Bootstrap's form classes, so fonts, focus rings and colors
 // come from the theme. These rules only lay out the panel.
