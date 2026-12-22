@@ -2,6 +2,8 @@
 title: "Home Page"
 ---
 
+<!--quarto publish gh-pages --no-render-->
+
 The **UC Center of Excellence on Unmanned Aircraft System Safety** has developed this portal of resources for all users of Unmanned Aircraft Systems within the University of California.
 
 ## UC Drone Web App
