@@ -111,6 +111,15 @@ main blockquote,
   padding: 0.5rem 1rem;
 }
 
+// ---- Captions
+figcaption,
+.figure-caption,
+.quarto-float-caption,
+.quarto-subfloat-caption,
+table caption {
+  color: $brand-gray-extra-dark;
+}
+
 // ---- VLOS estimator ----
 // Inputs use Bootstrap's form classes, so fonts, focus rings and colors
 // come from the theme. These rules only lay out the panel.
