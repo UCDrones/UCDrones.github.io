@@ -2,7 +2,7 @@
 title: "Updated Definitions for Federal Drone Restrictions"
 date: "2026-12-18"
 description: "Federal Acquisition Security Council updates list of Associated Elements"
-categories: [Regulations, CUAS]
+categories: [Regulations, ASDA]
 image: /images/NDAA.jpg
 draft: false
 ---

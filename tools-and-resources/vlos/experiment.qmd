@@ -236,7 +236,7 @@ fits |>
   kable(caption = "Fitted thresholds by drone")
 ```
 
-The 50% points fall within a narrow range, from `r fmt(min(fits$t50))`′ to `r fmt(max(fits$t50))`′. 
+The 50% points fall within a narrow range, from `r fmt(min(fits$t50))`′ to `r fmt(max(fits$t50))`′.
 
 ### Losing and regaining sight
 
@@ -255,4 +255,3 @@ events |>
 ```
 
 For every drone, observers needed a larger angle to find the drone again than to keep tracking it. Once a drone is lost, it has to come closer before it can be found again. Pilots who look away at a controller screen should expect the same.
-

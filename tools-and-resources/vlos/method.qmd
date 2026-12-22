@@ -4,7 +4,7 @@ description: "The geometry and equation behind the visual-acuity curves in the V
 editor: visual
 ---
 
-The colored curves in the [VLOS estimator](index.qmd) answer one question for every altitude: how far away, horizontally, can the drone be before it looks smaller than a chosen visual-acuity threshold?
+The colored curves in the [VLOS estimator](index.qmd) depict how far away, horizontally, can the drone be before it looks smaller than a chosen visual-acuity threshold.
 
 ## Geometry
 
@@ -41,27 +41,18 @@ $$
 
 If the discriminant $h^2 - 4tc$ is negative, the drone is below the threshold at every horizontal distance at that altitude, even directly overhead. The plot leaves a gap there instead of drawing a line.
 
-::: {.callout-note collapse="true"}
-## Why a closed form instead of a search?
 
-An earlier version stepped outward 2 ft at a time until the angle dropped below the threshold. That took roughly 200 ms per keystroke for a typical drone, could freeze the browser for very large inputs, and reported 2 ft when the drone was never visible. The closed form gives the same answer (checked to within floating-point error against a bisection search) in a fraction of a millisecond.
-:::
 
 ## Acuity thresholds
 
 Visual acuity is measured as the smallest angle, in arcminutes (′), that the eye can resolve. One arcminute is 1/60 of a degree.
 
 | Curve | Threshold | Basis |
-|----|----|----|
+|------------------------|------------------------|------------------------|
 | 20/20 resolution limit | 1′ | The Snellen standard for 20/20 vision: a 20/20 letter subtends 5′, and its strokes and gaps each subtend 1′. |
-| Max distance | 3′ | Source needed. |
-| Safe distance | 6′ | Source needed. |
+| Max distance | 3′ | Based on our [experiments](experiment.qmd) |
+| Safe distance | 6′ |  Based on our [experiments](experiment.qmd) |
 
-::: callout-warning
-## Source needed
-
-The 3′ and 6′ thresholds need a citation before this page is published. Without one, readers have no way to judge why those values were chosen.
-:::
 
 The 1′ curve is a *resolution* limit, not a *detection* limit. A dark, high-contrast object against a bright sky can sometimes be noticed at a smaller angle, while a low-contrast object may not be noticed at a much larger one.
 
