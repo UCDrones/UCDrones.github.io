@@ -4,7 +4,7 @@
     "href": "tools-and-resources/vlos/method.html",
     "title": "How the estimate works",
     "section": "",
-    "text": "The colored curves in the VLOS estimator answer one question for every altitude: how far away, horizontally, can the drone be before it looks smaller than a chosen visual-acuity threshold?",
+    "text": "The colored curves in the VLOS estimator depict how far away, horizontally, can the drone be before it looks smaller than a chosen visual-acuity threshold.",
     "crumbs": [
       "Tools and Resources",
       "How far can you really see the drone?",
@@ -28,7 +28,7 @@
     "href": "tools-and-resources/vlos/method.html#solving-for-the-maximum-distance",
     "title": "How the estimate works",
     "section": "Solving for the maximum distance",
-    "text": "Solving for the maximum distance\nLet \\(\\theta_{\\min}\\) be the acuity threshold and \\(t = \\tan\\theta_{\\min}\\). The drone is at or above the threshold wherever\n\\[\nt\\,d^2 - h\\,d + c \\le 0, \\qquad c = t\\left(a^2 - \\tfrac{1}{4}(w^2 + h^2)\\right) - w\\,a\n\\]\nThis is a quadratic in \\(d\\), so the farthest horizontal distance at which the drone still meets the threshold is its larger root:\n\\[\nd_{\\max} = \\frac{h + \\sqrt{h^2 - 4\\,t\\,c}}{2t}\n\\]\nIf the discriminant \\(h^2 - 4tc\\) is negative, the drone is below the threshold at every horizontal distance at that altitude, even directly overhead. The plot leaves a gap there instead of drawing a line.\n\n\n\n\n\n\nNoteWhy a closed form instead of a search?\n\n\n\n\n\nAn earlier version stepped outward 2 ft at a time until the angle dropped below the threshold. That took roughly 200 ms per keystroke for a typical drone, could freeze the browser for very large inputs, and reported 2 ft when the drone was never visible. The closed form gives the same answer (checked to within floating-point error against a bisection search) in a fraction of a millisecond.",
+    "text": "Solving for the maximum distance\nLet \\(\\theta_{\\min}\\) be the acuity threshold and \\(t = \\tan\\theta_{\\min}\\). The drone is at or above the threshold wherever\n\\[\nt\\,d^2 - h\\,d + c \\le 0, \\qquad c = t\\left(a^2 - \\tfrac{1}{4}(w^2 + h^2)\\right) - w\\,a\n\\]\nThis is a quadratic in \\(d\\), so the farthest horizontal distance at which the drone still meets the threshold is its larger root:\n\\[\nd_{\\max} = \\frac{h + \\sqrt{h^2 - 4\\,t\\,c}}{2t}\n\\]\nIf the discriminant \\(h^2 - 4tc\\) is negative, the drone is below the threshold at every horizontal distance at that altitude, even directly overhead. The plot leaves a gap there instead of drawing a line.",
     "crumbs": [
       "Tools and Resources",
       "How far can you really see the drone?",
@@ -40,7 +40,7 @@
     "href": "tools-and-resources/vlos/method.html#acuity-thresholds",
     "title": "How the estimate works",
     "section": "Acuity thresholds",
-    "text": "Acuity thresholds\nVisual acuity is measured as the smallest angle, in arcminutes (′), that the eye can resolve. One arcminute is 1/60 of a degree.\n\n\n\n\n\n\n\n\nCurve\nThreshold\nBasis\n\n\n\n\n20/20 resolution limit\n1′\nThe Snellen standard for 20/20 vision: a 20/20 letter subtends 5′, and its strokes and gaps each subtend 1′.\n\n\nMax distance\n3′\nSource needed.\n\n\nSafe distance\n6′\nSource needed.\n\n\n\n\n\n\n\n\n\nWarningSource needed\n\n\n\nThe 3′ and 6′ thresholds need a citation before this page is published. Without one, readers have no way to judge why those values were chosen.\n\n\nThe 1′ curve is a resolution limit, not a detection limit. A dark, high-contrast object against a bright sky can sometimes be noticed at a smaller angle, while a low-contrast object may not be noticed at a much larger one.",
+    "text": "Acuity thresholds\nVisual acuity is measured as the smallest angle, in arcminutes (′), that the eye can resolve. One arcminute is 1/60 of a degree.\n\n\n\nCurve\nThreshold\nBasis\n\n\n\n\n20/20 resolution limit\n1′\nThe Snellen standard for 20/20 vision: a 20/20 letter subtends 5′, and its strokes and gaps each subtend 1′.\n\n\nMax distance\n3′\nBased on our experiments\n\n\nSafe distance\n6′\nBased on our experiments\n\n\n\nThe 1′ curve is a resolution limit, not a detection limit. A dark, high-contrast object against a bright sky can sometimes be noticed at a smaller angle, while a low-contrast object may not be noticed at a much larger one.",
     "crumbs": [
       "Tools and Resources",
       "How far can you really see the drone?",

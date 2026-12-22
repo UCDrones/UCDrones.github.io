@@ -53,9 +53,9 @@ ul.task-list li input[type="checkbox"] {
 <script id="quarto-axe-checker-options" type="text/plain">dHJ1ZQ==</script>
 <script src="../../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../../site_libs/bootstrap/bootstrap-2cf6d31e77751e196f199f15d3c0a278.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="../../site_libs/bootstrap/bootstrap-dark-2cf6d31e77751e196f199f15d3c0a278.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="light">
-<link href="../../site_libs/bootstrap/bootstrap-2cf6d31e77751e196f199f15d3c0a278.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="../../site_libs/bootstrap/bootstrap-a05d82c47fb344e3159fd598660ef243.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="../../site_libs/bootstrap/bootstrap-dark-a05d82c47fb344e3159fd598660ef243.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="light">
+<link href="../../site_libs/bootstrap/bootstrap-a05d82c47fb344e3159fd598660ef243.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -417,7 +417,7 @@ window.Quarto = {
     <div>
     <div class="quarto-title-meta-heading">Modified</div>
     <div class="quarto-title-meta-contents">
-      <p class="date-modified">December 18, 2026</p>
+      <p class="date-modified">December 22, 2026</p>
     </div>
   </div>
     
@@ -428,7 +428,7 @@ window.Quarto = {
 </header>
 
 
-<p>The colored curves in the <a href="../../tools-and-resources/vlos/index.html">VLOS estimator</a> answer one question for every altitude: how far away, horizontally, can the drone be before it looks smaller than a chosen visual-acuity threshold?</p>
+<p>The colored curves in the <a href="../../tools-and-resources/vlos/index.html">VLOS estimator</a> depict how far away, horizontally, can the drone be before it looks smaller than a chosen visual-acuity threshold.</p>
 <section id="geometry" class="level2">
 <h2 class="anchored" data-anchor-id="geometry">Geometry</h2>
 <p>Picture the pilot and the drone from the side. The pilot’s eye is at the origin. The drone’s center is a horizontal distance <span class="math inline">\(d\)</span> away and at altitude <span class="math inline">\(a\)</span> above the eye. The drone’s side profile is treated as a rectangle <span class="math inline">\(w\)</span> wide and <span class="math inline">\(h\)</span> tall.</p>
@@ -454,32 +454,11 @@ t\,d^2 - h\,d + c \le 0, \qquad c = t\left(a^2 - \tfrac{1}{4}(w^2 + h^2)\right) 
 d_{\max} = \frac{h + \sqrt{h^2 - 4\,t\,c}}{2t}
 \]</span></p>
 <p>If the discriminant <span class="math inline">\(h^2 - 4tc\)</span> is negative, the drone is below the threshold at every horizontal distance at that altitude, even directly overhead. The plot leaves a gap there instead of drawing a line.</p>
-<div class="callout callout-style-default callout-note callout-titled">
-<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-1-contents" aria-controls="callout-1" aria-expanded="false" aria-label="Toggle callout">
-<div class="callout-icon-container">
-<i class="callout-icon"></i>
-</div>
-<div class="callout-title-container flex-fill">
-<span class="screen-reader-only">Note</span>Why a closed form instead of a search?
-</div>
-<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
-</div>
-<div id="callout-1" class="callout-1-contents callout-collapse collapse">
-<div class="callout-body-container callout-body">
-<p>An earlier version stepped outward 2 ft at a time until the angle dropped below the threshold. That took roughly 200 ms per keystroke for a typical drone, could freeze the browser for very large inputs, and reported 2 ft when the drone was never visible. The closed form gives the same answer (checked to within floating-point error against a bisection search) in a fraction of a millisecond.</p>
-</div>
-</div>
-</div>
 </section>
 <section id="acuity-thresholds" class="level2">
 <h2 class="anchored" data-anchor-id="acuity-thresholds">Acuity thresholds</h2>
 <p>Visual acuity is measured as the smallest angle, in arcminutes (′), that the eye can resolve. One arcminute is 1/60 of a degree.</p>
 <table class="caption-top table">
-<colgroup>
-<col style="width: 33%">
-<col style="width: 33%">
-<col style="width: 33%">
-</colgroup>
 <thead>
 <tr class="header">
 <th>Curve</th>
@@ -496,28 +475,15 @@ d_{\max} = \frac{h + \sqrt{h^2 - 4\,t\,c}}{2t}
 <tr class="even">
 <td>Max distance</td>
 <td>3′</td>
-<td>Source needed.</td>
+<td>Based on our <a href="../../tools-and-resources/vlos/experiment.html">experiments</a></td>
 </tr>
 <tr class="odd">
 <td>Safe distance</td>
 <td>6′</td>
-<td>Source needed.</td>
+<td>Based on our <a href="../../tools-and-resources/vlos/experiment.html">experiments</a></td>
 </tr>
 </tbody>
 </table>
-<div class="callout callout-style-default callout-warning callout-titled">
-<div class="callout-header d-flex align-content-center">
-<div class="callout-icon-container">
-<i class="callout-icon"></i>
-</div>
-<div class="callout-title-container flex-fill">
-<span class="screen-reader-only">Warning</span>Source needed
-</div>
-</div>
-<div class="callout-body-container callout-body">
-<p>The 3′ and 6′ thresholds need a citation before this page is published. Without one, readers have no way to judge why those values were chosen.</p>
-</div>
-</div>
 <p>The 1′ curve is a <em>resolution</em> limit, not a <em>detection</em> limit. A dark, high-contrast object against a bright sky can sometimes be noticed at a smaller angle, while a low-contrast object may not be noticed at a much larger one.</p>
 </section>
 <section id="worked-example" class="level2">
@@ -1142,7 +1108,7 @@ d_{\max} = \frac{h + \sqrt{h^2 - 4\,t\,c}}{2t}
 <footer class="footer">
   <div class="nav-footer">
     <div class="nav-footer-left">
-<p>© 2026 UC Center of Excellence on UAS Safety<br>Last updated: December 18, 2026</p>
+<p>© 2026 UC Center of Excellence on UAS Safety<br>Last updated: December 22, 2026</p>
 </div>   
     <div class="nav-footer-center">
       &nbsp;
